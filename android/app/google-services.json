@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "383421597607",
+    "project_id": "pertemuan10-2e40f",
+    "storage_bucket": "pertemuan10-2e40f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:383421597607:android:b1ff397eae620a6403d882",
+        "android_client_info": {
+          "package_name": "com.example.tugasp10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf1K6wV0gwHjU6b2UlKsoQa3o1VM-nfgM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
